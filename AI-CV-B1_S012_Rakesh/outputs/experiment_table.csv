@@ -1,0 +1,8 @@
+model,setup,imgsz,epochs,conf_chosen_on_val,val_mAP50,val_count_MAE,test_mAP50,test_mAP50_95,test_precision,test_recall,test_F1,test_count_MAE,test_bias,test_count_acc_pct,img_per_s
+yolov8n_640,YOLOv8n,640,30.0,0.3,0.868,17.675,0.866,0.502,0.828,0.815,0.822,18.05,-2.233,87.224,106.307
+yolov8n_960,YOLOv8n,960,30.0,0.35,0.906,15.867,0.9,0.546,0.877,0.831,0.853,18.042,-7.425,87.229,64.329
+yolov8s_640,YOLOv8s,640,30.0,0.35,0.894,16.892,0.888,0.537,0.857,0.837,0.847,16.892,-3.292,88.043,68.411
+yolov8n_640_tile_infer,YOLOv8n + tiles at inference only,640,30.0,0.45,0.792,23.158,0.766,0.414,0.751,0.753,0.752,26.9,0.5,80.959,25.034
+yolov8n_640_tiletrained,YOLOv8n trained and run on tiles,640,30.0,0.5,0.88,20.933,0.861,0.504,0.823,0.81,0.816,22.617,-2.283,83.991,24.619
+faster_rcnn_r50,Faster R-CNN ResNet50-FPN,min 960 / max 1280,8.0,0.45,0.857,17.175,0.875,0.503,0.855,0.846,0.85,11.3,-1.517,92.001,9.215
+naive_mean_count,always predict train mean (146.1),,,,,33.436,,,,,,23.22,,83.564,

@@ -1,0 +1,5 @@
+model,conf,small_recall_at_own_conf,small_recall_at_conf_0_25,overall_recall,precision,test_mAP50,test_count_MAE,img_per_s
+yolov8n_640,0.3,0.662,0.71,0.815,0.828,0.866,18.05,106.307
+yolov8n_640_tile_infer,0.45,0.626,0.735,0.753,0.751,0.766,26.9,25.034
+yolov8n_640_tiletrained,0.5,0.655,0.794,0.81,0.823,0.861,22.617,24.619
+yolov8n_960,0.35,0.679,0.744,0.831,0.877,0.9,18.042,64.329

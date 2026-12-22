@@ -1,0 +1,11 @@
+issue,count,action
+Very dense images (over 300 products),6,"max_det raised to 1000 for training, validation and inference"
+Boxes narrower than 16 px at a 640 px input,34172,Compared 640 vs 960 px and tiling (sections 4 and 10)
+Corrupt images found in the sampled pool,0,Skipped; the subset is drawn only from images that decode
+Images whose CSV size differs from the real file size,0,Real decoded size is used for normalisation
+Invalid boxes (no area after clipping),0,Dropped
+Boxes partly outside the image,1359,Clipped to the image
+Images resized to longest side 1280 px,800,"Labels are normalised, so they stay valid"
+Identical files across splits (MD5),0,Leakage check
+Near-duplicate images removed (dHash distance <= 4 bits),0,Perceptual leakage check; replaced by other images
+Pixel-corner annotations converted,117614,Converted to normalised YOLO format

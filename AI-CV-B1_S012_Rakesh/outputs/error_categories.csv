@@ -1,0 +1,6 @@
+category,ground_truth_boxes,missed,share_of_all_misses_%,miss_rate_in_category_%
+small,4465,1435,50.1,32.1
+occluded,0,0,0.0,0.0
+glare,131,48,1.7,36.6
+dark,807,160,5.6,19.8
+other,11550,1224,42.7,10.6
